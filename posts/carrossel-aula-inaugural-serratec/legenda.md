@@ -16,4 +16,4 @@ Obrigado ao Serratec pela parceria e pela confiança. E obrigado a cada resident
 
 Maior é o que serve. 💛
 
-#MentoriaDeCarreira #Serratec #ResidênciaEmTIC #ResidênciaEmDados #DesenvolvimentoProfissional #LMConsultoria
+#MentoriaDeCarreira #Serratec #ResidênciaEmTIC #ResidênciaEmDados #DesenvolvimentoProfissional

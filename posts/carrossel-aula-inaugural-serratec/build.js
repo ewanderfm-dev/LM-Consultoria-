@@ -24,7 +24,7 @@ h1 em{color:#ffd700}
 .mosaic img{width:100%;height:64px;object-fit:cover;border-radius:5px;display:block}
 .grid img{width:100%;border-radius:10px;display:block;border:1px solid rgba(255,215,0,.18)}
 `;
-const foot = (pg) => `<div class="foot"><div class="brand">LM Consultoria<span>Mentoria de Carreira · Serratec</span></div><div class="pg">${pg}</div></div>`;
+const foot = (pg) => `<div class="foot"><div class="brand">Mentoria de Carreira<span>Residência em TIC e Residência em Dados · Serratec</span></div><div class="pg">${pg}</div></div>`;
 const slides = [];
 // capa
 slides.push(`<div class="tag">Aula inaugural</div>
