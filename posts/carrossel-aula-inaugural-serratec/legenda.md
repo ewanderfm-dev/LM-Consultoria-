@@ -1,6 +1,6 @@
 Começou! 🚀
 
-Ontem foi a aula inaugural da disciplina Mentoria de Carreira na Residência em TIC e na Residência em Dados do Serratec.
+Aconteceu a aula inaugural da disciplina Mentoria de Carreira na Residência em TIC e na Residência em Dados do Serratec.
 
 Foram 75 participantes conectados, câmeras abertas e muita disposição para uma conversa que, no fundo, é sobre cada um: que profissional eu quero ser, e qual o caminho até lá?
 
