@@ -75,5 +75,6 @@ Para gerar a arte: `node posts/render.js posts/AAAA-MM-DD/post.json`
 | 13 | 2026-11-25 | Liderança (FGV pl Unid. 6) | Avaliar com justiça é olhar o ciclo inteiro: halo, recência e tendência central | quote/cobalt |
 | 14 | 2026-11-26 | Pessoas (FGV cs p50–52) | Quem entende necessidades engaja pessoas: Maslow aplicado à equipe | photo/teal |
 | 15 | 2026-11-27 | Comunicação (FGV ec p12–16) | Comunicar é garantir que o outro entendeu: ruído, feedback e não verbal | classic/slate |
+| 16 | 2026-11-28 | Projetos (FGV pj, stakeholders) | Todo projeto começa por quem ele toca: identificar, entender e engajar partes interessadas | band/graphite |
 
 Próximas sugestões do banco: Janela de Johari, campo de forças de Lewin, Canvas.

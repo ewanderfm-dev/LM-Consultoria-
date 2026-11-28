@@ -1,0 +1,16 @@
+{
+  "layout": "band",
+  "theme": "graphite",
+  "keyword": "PESSOAS",
+  "tag": "Pílula de Projetos",
+  "num": "#16",
+  "title": "Todo projeto começa <em>por quem ele toca.</em>",
+  "titleSize": 84,
+  "lead": "Antes do cronograma e do orçamento, vem a pergunta: quem é afetado por este projeto, e quem pode influenciá-lo?",
+  "items": [
+    { "h": "Identifique", "p": "Mapeie clientes, equipe, parceiros e quem decide." },
+    { "h": "Entenda", "p": "Cada parte interessada tem expectativas e preocupações próprias." },
+    { "h": "Engaje", "p": "Comunique com a frequência certa e ouça antes de entregar." }
+  ],
+  "cta": "Fonte: apostila FGV – Gestão de Projetos"
+}
