@@ -76,5 +76,6 @@ Para gerar a arte: `node posts/render.js posts/AAAA-MM-DD/post.json`
 | 14 | 2026-11-26 | Pessoas (FGV cs p50–52) | Quem entende necessidades engaja pessoas: Maslow aplicado à equipe | photo/teal |
 | 15 | 2026-11-27 | Comunicação (FGV ec p12–16) | Comunicar é garantir que o outro entendeu: ruído, feedback e não verbal | classic/slate |
 | 16 | 2026-11-28 | Projetos (FGV pj, stakeholders) | Todo projeto começa por quem ele toca: identificar, entender e engajar partes interessadas | band/graphite |
+| 17 | 2026-11-29 | Empreendedorismo (FGV emp + mentoria aulas 02–06) | Toda boa solução começa por uma dor real: escutar, nomear a dor, validar | cards/ivory |
 
 Próximas sugestões do banco: Janela de Johari, campo de forças de Lewin, Canvas.

@@ -1,0 +1,24 @@
+{
+  "layout": "cards",
+  "theme": "ivory",
+  "tag": "Pílula de Empreendedorismo",
+  "num": "#17",
+  "title": "Toda boa solução<br><em>começa por<br>uma dor real.</em>",
+  "titleSize": 88,
+  "lead": "Antes de construir, quem empreende aprende a ouvir. A mentalidade empreendedora começa pela empatia.",
+  "items": [
+    {
+      "h": "Escute",
+      "p": "Converse com quem vive o problema e pergunte sobre a rotina, não sobre a sua ideia."
+    },
+    {
+      "h": "Nomeie a dor",
+      "p": "Escreva em uma frase quem sofre, com o quê e por quê."
+    },
+    {
+      "h": "Valide",
+      "p": "Teste a solução com essas pessoas antes de investir tempo e dinheiro."
+    }
+  ],
+  "cta": "Fonte: apostila FGV – Empreendedorismo"
+}
