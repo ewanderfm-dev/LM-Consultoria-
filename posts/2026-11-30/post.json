@@ -1,0 +1,24 @@
+{
+  "layout": "quote",
+  "theme": "burgundy",
+  "tag": "Pílula de Cultura",
+  "num": "#18",
+  "title": "Cultura é o que<br>a equipe faz<br><em>quando ninguém<br>está olhando.</em>",
+  "titleSize": 78,
+  "lead": "Mais do que o quadro de valores na parede, a cultura organizacional aparece nas escolhas de todos os dias.",
+  "items": [
+    {
+      "h": "Valores vividos",
+      "p": "O que é premiado e tolerado diz mais que o discurso."
+    },
+    {
+      "h": "Rituais",
+      "p": "Reuniões, celebrações e rotinas ensinam o que importa."
+    },
+    {
+      "h": "Exemplo do líder",
+      "p": "A equipe repete o que o líder faz, mais do que o que ele diz."
+    }
+  ],
+  "cta": "Fonte: apostila FGV – Gestão de Pessoas e Liderança"
+}
