@@ -78,5 +78,6 @@ Para gerar a arte: `node posts/render.js posts/AAAA-MM-DD/post.json`
 | 16 | 2026-11-28 | Projetos (FGV pj, stakeholders) | Todo projeto começa por quem ele toca: identificar, entender e engajar partes interessadas | band/graphite |
 | 17 | 2026-11-29 | Empreendedorismo (FGV emp + mentoria aulas 02–06) | Toda boa solução começa por uma dor real: escutar, nomear a dor, validar | cards/ivory |
 | 18 | 2026-11-30 | Cultura (FGV pl Unid. 1) | Cultura é o que a equipe faz quando ninguém está olhando: valores vividos, rituais, exemplo | quote/burgundy |
+| 19 | 2026-12-01 | Gestão (FGV pl Unid. 7) | Meça menos, enxergue mais: poucos indicadores, valor agregado e diálogo | editorial/cobalt |
 
 Próximas sugestões do banco: Janela de Johari, campo de forças de Lewin, Canvas.

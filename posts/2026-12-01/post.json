@@ -1,0 +1,15 @@
+{
+  "layout": "editorial",
+  "theme": "cobalt",
+  "tag": "Pílula de Gestão",
+  "num": "#19",
+  "title": "Meça menos.<br><em>Enxergue mais.</em>",
+  "titleSize": 132,
+  "lead": "Painéis com dezenas de indicadores costumam esconder o essencial. Bons programas de avaliação escolhem o que medir.",
+  "items": [
+    { "h": "Poucos indicadores", "p": "Fique com os números que de fato mudam decisões." },
+    { "h": "Valor agregado", "p": "Meça o resultado gerado para o cliente, não só o esforço." },
+    { "h": "Diálogo", "p": "Use o número para abrir conversas, não para encerrá-las." }
+  ],
+  "cta": "Fonte: apostila FGV – Gestão de Pessoas e Liderança"
+}
