@@ -1,0 +1,24 @@
+{
+  "layout": "photo",
+  "theme": "plum",
+  "tag": "Pílula de Liderança",
+  "num": "#20",
+  "title": "O melhor de<br>cada lugar<br><em>faz a equipe maior.</em>",
+  "titleSize": 86,
+  "lead": "Em equipes de culturas e regiões diferentes, a postura do líder define se a diversidade vira atrito ou vantagem.",
+  "items": [
+    {
+      "h": "Etnocêntrica",
+      "p": "Impõe o modelo da matriz a todos. Rápida, mas surda."
+    },
+    {
+      "h": "Policêntrica",
+      "p": "Adapta-se a cada local. Respeita, mas fragmenta."
+    },
+    {
+      "h": "Geocêntrica",
+      "p": "Une o melhor de cada lugar em uma visão comum."
+    }
+  ],
+  "cta": "Fonte: apostila FGV – Pessoas e Internacionalização"
+}
