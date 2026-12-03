@@ -1,0 +1,25 @@
+{
+  "layout": "band",
+  "theme": "slate",
+  "keyword": "ALINHAR",
+  "tag": "Pílula de Carreira",
+  "num": "#21",
+  "title": "Talento cresce<br><em>quando serve<br>à estratégia.</em>",
+  "titleSize": 84,
+  "lead": "As empresas definem as competências organizacionais de que precisam. Quem cresce encontra a ponte entre elas e as próprias.",
+  "items": [
+    {
+      "h": "Conheça a estratégia",
+      "p": "Entenda para onde a empresa vai e o que ela precisa para chegar lá."
+    },
+    {
+      "h": "Encontre a ponte",
+      "p": "Ligue suas competências às competências que a organização valoriza."
+    },
+    {
+      "h": "Mostre o impacto",
+      "p": "Traduza o seu trabalho em resultado para o negócio e para as pessoas."
+    }
+  ],
+  "cta": "Fonte: apostila FGV – Cargos, Carreiras e Remuneração"
+}
