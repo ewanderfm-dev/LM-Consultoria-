@@ -81,5 +81,6 @@ Para gerar a arte: `node posts/render.js posts/AAAA-MM-DD/post.json`
 | 19 | 2026-12-01 | Gestão (FGV pl Unid. 7) | Meça menos, enxergue mais: poucos indicadores, valor agregado e diálogo | editorial/cobalt |
 | 20 | 2026-12-02 | Liderança (FGV pi, orientações) | O melhor de cada lugar faz a equipe maior: etnocêntrica, policêntrica, geocêntrica | photo/plum |
 | 21 | 2026-12-03 | Carreira (FGV cc, competências organizacionais) | Talento cresce quando serve à estratégia: conhecer, conectar, mostrar impacto | band/slate |
+| 22 | 2026-12-04 | Pessoas (FGV pl Unid. 3, clima) | Clima bom se constrói todo dia: medir, responder e cuidar | cards/teal |
 
 Próximas sugestões do banco: Janela de Johari, campo de forças de Lewin, Canvas.

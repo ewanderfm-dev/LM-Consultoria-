@@ -1,0 +1,24 @@
+{
+  "layout": "cards",
+  "theme": "teal",
+  "tag": "Pílula de Pessoas",
+  "num": "#22",
+  "title": "Clima bom<br><em>se constrói<br>todo dia.</em>",
+  "titleSize": 110,
+  "lead": "O clima organizacional é a forma como as pessoas percebem o lugar onde trabalham. E percepção se cuida com atitudes.",
+  "items": [
+    {
+      "h": "Meça o clima",
+      "p": "Pesquisas e conversas individuais mostram o que a equipe sente."
+    },
+    {
+      "h": "Responda",
+      "p": "Devolva os resultados e mostre o que vai mudar."
+    },
+    {
+      "h": "Cuide",
+      "p": "Reconhecimento, respeito e clareza pesam mais que grandes eventos."
+    }
+  ],
+  "cta": "Fonte: apostila FGV – Gestão de Pessoas e Liderança"
+}
