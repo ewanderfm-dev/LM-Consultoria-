@@ -1,0 +1,24 @@
+{
+  "layout": "quote",
+  "theme": "ivory",
+  "tag": "Pílula de Carreira",
+  "num": "#23",
+  "title": "Sua história<br>convence quando<br><em>mostra resultado.</em>",
+  "titleSize": 88,
+  "lead": "Em entrevistas e avaliações, adjetivos dizem pouco. Fatos bem contados dizem tudo.",
+  "items": [
+    {
+      "h": "Situação",
+      "p": "Qual era o contexto e o desafio, em poucas frases."
+    },
+    {
+      "h": "Ação",
+      "p": "O que você fez, de fato, e por que escolheu esse caminho."
+    },
+    {
+      "h": "Resultado",
+      "p": "O que mudou, com números sempre que possível."
+    }
+  ],
+  "cta": "Fonte: apostila FGV – Gestão de Desempenho"
+}
