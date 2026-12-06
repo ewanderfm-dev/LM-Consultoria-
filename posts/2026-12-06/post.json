@@ -1,0 +1,24 @@
+{
+  "layout": "classic",
+  "theme": "navy",
+  "tag": "Pílula de Liderança",
+  "num": "#24",
+  "title": "Autoridade se recebe.<br><em>Influência<br>se conquista.</em>",
+  "titleSize": 84,
+  "lead": "O cargo dá ao líder poder formal. Mas as pessoas seguem de verdade quem conquista confiança.",
+  "items": [
+    {
+      "h": "Poder do cargo",
+      "p": "Define decisões, mas sozinho gera obediência, não compromisso."
+    },
+    {
+      "h": "Poder do conhecimento",
+      "p": "Quem domina o assunto e compartilha o que sabe ganha respeito."
+    },
+    {
+      "h": "Poder do exemplo",
+      "p": "Coerência entre o que se diz e o que se faz cria seguidores."
+    }
+  ],
+  "cta": "Fonte: apostila FGV – Gestão de Pessoas e Liderança"
+}

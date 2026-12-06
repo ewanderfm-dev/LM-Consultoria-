@@ -83,5 +83,6 @@ Para gerar a arte: `node posts/render.js posts/AAAA-MM-DD/post.json`
 | 21 | 2026-12-03 | Carreira (FGV cc, competências organizacionais) | Talento cresce quando serve à estratégia: conhecer, conectar, mostrar impacto | band/slate |
 | 22 | 2026-12-04 | Pessoas (FGV pl Unid. 3, clima) | Clima bom se constrói todo dia: medir, responder e cuidar | cards/teal |
 | 23 | 2026-12-05 | Carreira (mentoria aulas 11–15 + FGV gd p86) | Sua história convence quando mostra resultado: Situação, Ação, Resultado | quote/ivory |
+| 24 | 2026-12-06 | Liderança (FGV pl Unid. 1, poder) | Autoridade se recebe, influência se conquista: cargo, conhecimento, exemplo | classic/navy |
 
 Próximas sugestões do banco: Janela de Johari, campo de forças de Lewin, Canvas.
