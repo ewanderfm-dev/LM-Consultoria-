@@ -1,0 +1,25 @@
+{
+  "layout": "band",
+  "theme": "cobalt",
+  "keyword": "MOTIVAR",
+  "tag": "Pílula de Pessoas",
+  "num": "#25",
+  "title": "Motivação<br>nasce dentro.<br><em>O líder cuida<br>do terreno.</em>",
+  "titleSize": 76,
+  "lead": "Ninguém motiva ninguém à força. Mas o líder cria, ou destrói, as condições para que cada pessoa queira dar o seu melhor.",
+  "items": [
+    {
+      "h": "Autonomia",
+      "p": "Combine o resultado esperado e confie no caminho de quem executa."
+    },
+    {
+      "h": "Reconhecimento",
+      "p": "Diga, com fatos, o que foi bem feito."
+    },
+    {
+      "h": "Propósito",
+      "p": "Conecte cada tarefa a algo maior."
+    }
+  ],
+  "cta": "Fonte: apostila FGV – Gestão de Pessoas e Liderança"
+}

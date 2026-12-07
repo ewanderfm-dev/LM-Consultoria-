@@ -84,5 +84,6 @@ Para gerar a arte: `node posts/render.js posts/AAAA-MM-DD/post.json`
 | 22 | 2026-12-04 | Pessoas (FGV pl Unid. 3, clima) | Clima bom se constrói todo dia: medir, responder e cuidar | cards/teal |
 | 23 | 2026-12-05 | Carreira (mentoria aulas 11–15 + FGV gd p86) | Sua história convence quando mostra resultado: Situação, Ação, Resultado | quote/ivory |
 | 24 | 2026-12-06 | Liderança (FGV pl Unid. 1, poder) | Autoridade se recebe, influência se conquista: cargo, conhecimento, exemplo | classic/navy |
+| 25 | 2026-12-07 | Pessoas (FGV pl Unid. 2, motivação) | Motivação nasce dentro, o líder cuida do terreno: autonomia, reconhecimento, propósito | band/cobalt |
 
 Próximas sugestões do banco: Janela de Johari, campo de forças de Lewin, Canvas.
