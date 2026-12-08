@@ -85,5 +85,6 @@ Para gerar a arte: `node posts/render.js posts/AAAA-MM-DD/post.json`
 | 23 | 2026-12-05 | Carreira (mentoria aulas 11–15 + FGV gd p86) | Sua história convence quando mostra resultado: Situação, Ação, Resultado | quote/ivory |
 | 24 | 2026-12-06 | Liderança (FGV pl Unid. 1, poder) | Autoridade se recebe, influência se conquista: cargo, conhecimento, exemplo | classic/navy |
 | 25 | 2026-12-07 | Pessoas (FGV pl Unid. 2, motivação) | Motivação nasce dentro, o líder cuida do terreno: autonomia, reconhecimento, propósito | band/cobalt |
+| 26 | 2026-12-08 | Liderança (FGV pl p46, caminho-objetivo) | O líder abre o caminho até a meta: diretivo, de apoio, participativo, orientado à realização | editorial/graphite |
 
 Próximas sugestões do banco: Janela de Johari, campo de forças de Lewin, Canvas.

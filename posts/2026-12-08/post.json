@@ -1,0 +1,28 @@
+{
+  "layout": "editorial",
+  "theme": "graphite",
+  "tag": "Pílula de Liderança",
+  "num": "#26",
+  "title": "O líder abre<br><em>o caminho até a meta.</em>",
+  "titleSize": 104,
+  "lead": "Na teoria do caminho-objetivo, o líder remove obstáculos e dá o apoio que cada situação pede.",
+  "items": [
+    {
+      "h": "Diretivo",
+      "p": "Mostra com clareza o que se espera e como chegar lá."
+    },
+    {
+      "h": "De apoio",
+      "p": "Cuida do bem-estar de quem está fazendo o trabalho."
+    },
+    {
+      "h": "Participativo",
+      "p": "Decide junto, apoiado nas opiniões da equipe."
+    },
+    {
+      "h": "Orientado à realização",
+      "p": "Propõe desafios e demonstra confiança na equipe."
+    }
+  ],
+  "cta": "Fonte: apostila FGV – Gestão de Pessoas e Liderança"
+}
