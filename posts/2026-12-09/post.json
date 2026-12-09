@@ -1,0 +1,24 @@
+{
+  "layout": "cards",
+  "theme": "slate",
+  "tag": "Pílula de Projetos",
+  "num": "#27",
+  "title": "Clareza<br>cabe em<br><em>uma página.</em>",
+  "titleSize": 118,
+  "lead": "O Canvas de projeto reúne em um só quadro o que todos precisam entender antes de começar.",
+  "items": [
+    {
+      "h": "Por quê",
+      "p": "Justificativa, objetivo e benefícios esperados."
+    },
+    {
+      "h": "O quê",
+      "p": "Produto, requisitos, entregas e restrições."
+    },
+    {
+      "h": "Quem e como",
+      "p": "Partes interessadas, equipe, riscos, prazos e custos."
+    }
+  ],
+  "cta": "Fonte: apostila FGV – Gestão de Projetos"
+}
