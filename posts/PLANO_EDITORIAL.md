@@ -87,5 +87,6 @@ Para gerar a arte: `node posts/render.js posts/AAAA-MM-DD/post.json`
 | 25 | 2026-12-07 | Pessoas (FGV pl Unid. 2, motivação) | Motivação nasce dentro, o líder cuida do terreno: autonomia, reconhecimento, propósito | band/cobalt |
 | 26 | 2026-12-08 | Liderança (FGV pl p46, caminho-objetivo) | O líder abre o caminho até a meta: diretivo, de apoio, participativo, orientado à realização | editorial/graphite |
 | 27 | 2026-12-09 | Projetos (FGV pj, Canvas) | Clareza cabe em uma página: Canvas de projeto (por quê, o quê, quem e como) | cards/slate |
+| 28 | 2026-12-10 | Cultura (Hofstede, mentoria aula 08 + FGV co) | Quem entende culturas constrói pontes: hierarquia, indivíduo e grupo, incerteza | quote/teal |
 
 Próximas sugestões do banco: Janela de Johari, campo de forças de Lewin, Canvas.

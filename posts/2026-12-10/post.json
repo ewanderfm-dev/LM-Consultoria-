@@ -1,0 +1,24 @@
+{
+  "layout": "quote",
+  "theme": "teal",
+  "tag": "Pílula de Cultura",
+  "num": "#28",
+  "title": "Quem entende culturas<br><em>constrói pontes.</em>",
+  "titleSize": 84,
+  "lead": "As dimensões de Hofstede explicam por que pessoas competentes reagem de formas diferentes.",
+  "items": [
+    {
+      "h": "Hierarquia",
+      "p": "Quanto a hierarquia é aceita ou questionada."
+    },
+    {
+      "h": "Indivíduo e grupo",
+      "p": "Se o mérito é visto como pessoal ou coletivo."
+    },
+    {
+      "h": "Incerteza",
+      "p": "Quanto se precisa de regras claras."
+    }
+  ],
+  "cta": "Fonte: apostila FGV – Comportamento Organizacional"
+}
