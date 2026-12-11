@@ -1,0 +1,24 @@
+{
+  "layout": "photo",
+  "theme": "ivory",
+  "tag": "Pílula de Estratégia",
+  "num": "#29",
+  "title": "Quem conhece<br>seu público<br><em>fala ao coração.</em>",
+  "titleSize": 90,
+  "lead": "A persona transforma um público genérico em uma pessoa concreta, com rotina, desafios e critérios próprios.",
+  "items": [
+    {
+      "h": "Quem é",
+      "p": "Perfil, rotina e contexto de quem você serve."
+    },
+    {
+      "h": "O que precisa",
+      "p": "Dores, objetivos e o que tira o seu sono."
+    },
+    {
+      "h": "Como decide",
+      "p": "Critérios e influências até a escolha."
+    }
+  ],
+  "cta": "Fonte: apostila FGV – Comportamento do Consumidor"
+}
