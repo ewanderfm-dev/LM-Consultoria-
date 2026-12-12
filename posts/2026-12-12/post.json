@@ -1,0 +1,16 @@
+{
+  "layout": "band",
+  "theme": "burgundy",
+  "keyword": "VALOR",
+  "tag": "Pílula de Gestão",
+  "num": "#30",
+  "title": "Remuneração justa<br><em>é estratégia.</em>",
+  "titleSize": 86,
+  "lead": "Salário não é só custo: é uma mensagem clara sobre o que a empresa valoriza e reconhece.",
+  "items": [
+    { "h": "Equilíbrio interno", "p": "Cargos de peso semelhante, pagamento coerente." },
+    { "h": "Competitividade", "p": "A remuneração acompanha o mercado para atrair e reter talentos." },
+    { "h": "Reconhecimento", "p": "Uma parte variável premia o desempenho que faz diferença." }
+  ],
+  "cta": "Fonte: apostila FGV – Cargos, Carreiras e Remuneração"
+}
