@@ -1,0 +1,15 @@
+{
+  "layout": "classic",
+  "theme": "cobalt",
+  "tag": "Pílula de Gestão",
+  "num": "#31",
+  "title": "Papel claro<br><em>liberta a equipe.</em>",
+  "titleSize": 118,
+  "lead": "Uma boa descrição de cargo não engessa ninguém. Ela dá a cada pessoa a segurança de saber o que se espera dela.",
+  "items": [
+    { "h": "Para que o cargo existe", "p": "A missão e as entregas principais, em poucas linhas." },
+    { "h": "Como o resultado é medido", "p": "Os indicadores que mostram se o papel foi bem cumprido." },
+    { "h": "O que é preciso para crescer", "p": "As competências que levam ao próximo passo da carreira." }
+  ],
+  "cta": "Fonte: apostila FGV – Cargos, Carreiras e Remuneração"
+}

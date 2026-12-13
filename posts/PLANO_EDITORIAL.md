@@ -90,5 +90,6 @@ Para gerar a arte: `node posts/render.js posts/AAAA-MM-DD/post.json`
 | 28 | 2026-12-10 | Cultura (Hofstede, mentoria aula 08 + FGV co) | Quem entende culturas constrói pontes: hierarquia, indivíduo e grupo, incerteza | quote/teal |
 | 29 | 2026-12-11 | Estratégia (FGV cs, persona) | Quem conhece seu público fala ao coração: quem é, o que precisa, como decide | photo/ivory |
 | 30 | 2026-12-12 | Gestão (FGV cc, remuneração) | Remuneração justa é estratégia: equilíbrio interno, competitividade, reconhecimento | band/burgundy |
+| 31 | 2026-12-13 | Gestão (FGV cc Unid. 2, descrição de cargos) | Papel claro liberta a equipe: missão, indicadores e competências do cargo | classic/cobalt |
 
 Próximas sugestões do banco: Janela de Johari, campo de forças de Lewin, Canvas.
