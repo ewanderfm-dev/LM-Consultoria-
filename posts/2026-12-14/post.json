@@ -1,0 +1,24 @@
+{
+  "layout": "cards",
+  "theme": "navy",
+  "tag": "Pílula de Liderança",
+  "num": "#32",
+  "title": "Desempenho<br>se cuida<br><em>o ano inteiro.</em>",
+  "titleSize": 92,
+  "lead": "Avaliação contínua troca o susto da avaliação anual por conversas frequentes que ajudam a corrigir a rota a tempo.",
+  "items": [
+    {
+      "h": "Converse",
+      "p": "Encontros individuais curtos e regulares com cada pessoa."
+    },
+    {
+      "h": "Registre fatos",
+      "p": "Anote entregas e situações ao longo de todo o ciclo."
+    },
+    {
+      "h": "Ajuste a rota",
+      "p": "Corrija e reconheça no momento, quando ainda faz diferença."
+    }
+  ],
+  "cta": "Fonte: apostila FGV – Gestão de Pessoas e Liderança"
+}
