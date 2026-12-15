@@ -1,0 +1,15 @@
+{
+  "layout": "editorial",
+  "theme": "slate",
+  "tag": "Pílula de Carreira",
+  "num": "#33",
+  "title": "Quem tem missão<br><em>escolhe melhor.</em>",
+  "titleSize": 120,
+  "lead": "Uma missão pessoal escrita funciona como bússola: ajuda a dizer sim ao que importa e não ao que dispersa.",
+  "items": [
+    { "h": "Valores", "p": "O que é inegociável para você, em qualquer cargo ou empresa." },
+    { "h": "Talentos", "p": "O que você faz bem e com energia, mesmo nos dias difíceis." },
+    { "h": "Contribuição", "p": "Quem você quer servir e que diferença quer deixar." }
+  ],
+  "cta": "Fonte: apostila FGV – Cargos, Carreiras e Remuneração"
+}
