@@ -1,0 +1,24 @@
+{
+  "layout": "photo",
+  "theme": "graphite",
+  "tag": "Pílula de Mudança",
+  "num": "#34",
+  "title": "Para avançar,<br><em>solte o freio.</em>",
+  "titleSize": 96,
+  "lead": "Toda mudança vive um cabo de guerra entre forças que empurram e forças que seguram. Lewin chamou isso de campo de forças.",
+  "items": [
+    {
+      "h": "Motrizes",
+      "p": "Propósito, oportunidade e apoio: o que empurra."
+    },
+    {
+      "h": "Restritivas",
+      "p": "Medo, hábito e falta de recursos: o que segura."
+    },
+    {
+      "h": "A chave",
+      "p": "Afrouxar o que trava vale mais que empurrar forte."
+    }
+  ],
+  "cta": "Fonte: apostila FGV – Pessoas e Internacionalização"
+}
