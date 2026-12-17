@@ -1,0 +1,15 @@
+{
+  "layout": "classic",
+  "theme": "ivory",
+  "tag": "Pílula de Carreira",
+  "num": "#35",
+  "title": "Feedback<br><em>amplia a visão.</em>",
+  "titleSize": 120,
+  "lead": "A Janela de Johari mostra que parte de quem somos só aparece no olhar do outro. O feedback abre essa janela.",
+  "items": [
+    { "h": "Área aberta", "p": "O que você e as pessoas ao redor conhecem de você." },
+    { "h": "Ponto cego", "p": "O que os outros percebem e você ainda não vê." },
+    { "h": "Área oculta", "p": "O que só você sabe e pode escolher compartilhar." }
+  ],
+  "cta": "Fonte: apostila FGV – Gestão de Desempenho"
+}

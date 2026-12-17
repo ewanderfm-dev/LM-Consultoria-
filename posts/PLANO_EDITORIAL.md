@@ -94,5 +94,6 @@ Para gerar a arte: `node posts/render.js posts/AAAA-MM-DD/post.json`
 | 32 | 2026-12-14 | Liderança (FGV pl Unid. 7, avaliação contínua) | Desempenho se cuida o ano inteiro: conversar, registrar, ajustar | cards/navy |
 | 33 | 2026-12-15 | Carreira (mentoria missão de vida + FGV cc) | Quem tem missão escolhe melhor: valores, talentos, contribuição | editorial/slate |
 | 34 | 2026-12-16 | Mudança (mentoria campo de forças + FGV pi) | Para avançar, solte o freio: motrizes, restritivas, afrouxar o que trava | photo/graphite |
+| 35 | 2026-12-17 | Carreira (mentoria Johari + FGV gd p86) | Feedback amplia a visão: área aberta, ponto cego, área oculta | classic/ivory |
 
-Próximas sugestões do banco: Janela de Johari, BSC, liderança situacional E1–E4.
+Próximas sugestões do banco: SWOT pessoal, BSC, liderança situacional E1–E4.
