@@ -1,0 +1,15 @@
+{
+  "layout": "quote",
+  "theme": "plum",
+  "tag": "Pílula de Carreira",
+  "num": "#36",
+  "title": "Estratégia começa<br><em>em você.</em>",
+  "titleSize": 100,
+  "lead": "A SWOT pessoal aplica à carreira a mesma lógica que as empresas usam para decidir onde jogar.",
+  "items": [
+    { "h": "Olhar para dentro", "p": "Forças e fraquezas que você controla." },
+    { "h": "Olhar para fora", "p": "Oportunidades e ameaças do mercado." },
+    { "h": "Cruzar os dois", "p": "Suas forças a serviço das oportunidades." }
+  ],
+  "cta": "Fonte: apostila FGV – Estratégia de Negócios"
+}
