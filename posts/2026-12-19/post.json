@@ -1,0 +1,15 @@
+{
+  "layout": "cards",
+  "theme": "cobalt",
+  "tag": "Pílula de Estratégia",
+  "num": "#37",
+  "title": "Resultado<br>começa<br><em>nas pessoas.</em>",
+  "titleSize": 108,
+  "lead": "O Balanced Scorecard mostra que o número financeiro é o fim de uma cadeia, e não o começo.",
+  "items": [
+    { "h": "Aprendizado e crescimento", "p": "Pessoas preparadas, com conhecimento e ferramentas." },
+    { "h": "Processos e clientes", "p": "Processos melhores entregam mais valor a quem compra." },
+    { "h": "Resultado financeiro", "p": "O reflexo de pessoas e processos bem cuidados." }
+  ],
+  "cta": "Fonte: apostila FGV – Gestão de Desempenho"
+}
