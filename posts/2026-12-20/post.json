@@ -1,0 +1,16 @@
+{
+  "layout": "band",
+  "theme": "teal",
+  "keyword": "EVOLUIR",
+  "tag": "Pílula de Carreira",
+  "num": "#38",
+  "title": "Quem<br>se avalia<br><em>evolui<br>com rumo.</em>",
+  "titleSize": 92,
+  "lead": "A roda de competências transforma uma impressão vaga sobre si mesmo em um retrato claro, que orienta o próximo passo.",
+  "items": [
+    { "h": "Mapear", "p": "Liste as competências que o seu papel exige." },
+    { "h": "Pontuar", "p": "Atribua a cada uma, com honestidade, uma nota de zero a dez." },
+    { "h": "Priorizar", "p": "Escolha duas para desenvolver e leve ao PDI." }
+  ],
+  "cta": "Fonte: apostila FGV – Gestão de Pessoas e Liderança"
+}

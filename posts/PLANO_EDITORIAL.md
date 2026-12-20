@@ -97,5 +97,6 @@ Para gerar a arte: `node posts/render.js posts/AAAA-MM-DD/post.json`
 | 35 | 2026-12-17 | Carreira (mentoria Johari + FGV gd p86) | Feedback amplia a visão: área aberta, ponto cego, área oculta | classic/ivory |
 | 36 | 2026-12-18 | Carreira (mentoria SWOT pessoal + FGV en) | Estratégia começa em você: olhar para dentro, para fora e cruzar | quote/plum |
 | 37 | 2026-12-19 | Estratégia (FGV gd, BSC) | Resultado começa nas pessoas: aprendizado, processos e clientes, financeiro | cards/cobalt |
+| 38 | 2026-12-20 | Carreira (mentoria roda de competências + FGV pl U9) | Quem se avalia evolui com rumo: mapear, pontuar, priorizar | band/teal |
 
-Próximas sugestões do banco: negociação baseada em interesses, roda de competências, liderança situacional E1–E4.
+Próximas sugestões do banco: negociação baseada em interesses, plano de autocuidado, miopia gerencial, liderança situacional E1–E4.
