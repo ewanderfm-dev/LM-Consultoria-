@@ -1,0 +1,15 @@
+{
+  "layout": "editorial",
+  "theme": "ivory",
+  "tag": "Pílula de Gestão",
+  "num": "#39",
+  "title": "Quem olha longe<br><em>decide melhor.</em>",
+  "titleSize": 116,
+  "lead": "A miopia gerencial é enxergar só o que está perto: o próprio mercado, o próprio jeito de fazer, o resultado do trimestre.",
+  "items": [
+    { "h": "Ampliar o mapa", "p": "Observe outros mercados, culturas e setores antes de decidir." },
+    { "h": "Ouvir quem está longe", "p": "Clientes e equipes da ponta veem o que o escritório não vê." },
+    { "h": "Pensar o amanhã", "p": "Pese o efeito de cada decisão nos próximos anos, não só no mês." }
+  ],
+  "cta": "Fonte: apostila FGV – Pessoas e Internacionalização"
+}
