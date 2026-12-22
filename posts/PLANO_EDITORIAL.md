@@ -99,5 +99,6 @@ Para gerar a arte: `node posts/render.js posts/AAAA-MM-DD/post.json`
 | 37 | 2026-12-19 | Estratégia (FGV gd, BSC) | Resultado começa nas pessoas: aprendizado, processos e clientes, financeiro | cards/cobalt |
 | 38 | 2026-12-20 | Carreira (mentoria roda de competências + FGV pl U9) | Quem se avalia evolui com rumo: mapear, pontuar, priorizar | band/teal |
 | 39 | 2026-12-21 | Estratégia e gestão (FGV pi, miopia gerencial) | Quem olha longe decide melhor: ampliar o mapa, ouvir a ponta, pensar o amanhã | editorial/ivory |
+| 40 | 2026-12-22 | Pessoas (mentoria negociação por interesses + FGV pl U3) | Acordo bom serve aos dois lados: pessoas, interesses, opções | photo/burgundy |
 
-Próximas sugestões do banco: negociação baseada em interesses, plano de autocuidado, PRINCE2 gerenciar por exceção, liderança situacional E1–E4.
+Próximas sugestões do banco: plano de autocuidado, liderança situacional E1–E4 (aprofundar), três atitudes empreendedoras. Evitar PRINCE2 gerenciar por exceção (já coberto na #08), liderança situacional E1–E4.

@@ -1,0 +1,24 @@
+{
+  "layout": "photo",
+  "theme": "burgundy",
+  "tag": "Pílula de Pessoas",
+  "num": "#40",
+  "title": "Acordo bom<br><em>serve aos dois lados.</em>",
+  "titleSize": 96,
+  "lead": "Na negociação baseada em interesses, a pergunta deixa de ser \"quem ganha?\" e vira \"do que cada um precisa?\".",
+  "items": [
+    {
+      "h": "Pessoas",
+      "p": "Respeito com as pessoas, firmeza com o problema."
+    },
+    {
+      "h": "Interesses",
+      "p": "Pergunte o porquê por trás de cada posição."
+    },
+    {
+      "h": "Opções",
+      "p": "Crie junto soluções em que os dois ganham."
+    }
+  ],
+  "cta": "Fonte: apostila FGV – Gestão de Pessoas e Liderança"
+}
