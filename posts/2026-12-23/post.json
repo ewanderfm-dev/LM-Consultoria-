@@ -1,0 +1,15 @@
+{
+  "layout": "quote",
+  "theme": "slate",
+  "tag": "Pílula de Pessoas",
+  "num": "#41",
+  "title": "Quem se cuida<br><em>cuida melhor.</em>",
+  "titleSize": 104,
+  "lead": "Um plano de autocuidado trata energia como recurso estratégico, e não como algo que sobra no fim do dia.",
+  "items": [
+    { "h": "Corpo", "p": "Sono, movimento e pausas reais na agenda." },
+    { "h": "Mente", "p": "Limites claros e tempo para se desconectar." },
+    { "h": "Vínculos", "p": "Família, amigos e o propósito que sustenta." }
+  ],
+  "cta": "Fonte: apostila FGV – Gestão de Pessoas e Liderança"
+}
