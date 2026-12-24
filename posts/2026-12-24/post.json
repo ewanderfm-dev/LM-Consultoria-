@@ -1,0 +1,25 @@
+{
+  "layout": "band",
+  "theme": "navy",
+  "keyword": "DISCERNIR",
+  "tag": "Pílula de Liderança",
+  "num": "#42",
+  "title": "Cada pessoa<br>pede o líder<br><em>do seu momento.</em>",
+  "titleSize": 78,
+  "lead": "Na liderança situacional, o estilo do líder acompanha a maturidade de quem é liderado em cada tarefa.",
+  "items": [
+    {
+      "h": "Direção",
+      "p": "Para quem começa: instruções claras e acompanhamento próximo."
+    },
+    {
+      "h": "Orientação e apoio",
+      "p": "Para quem cresce: diálogo frequente, incentivo e escuta atenta."
+    },
+    {
+      "h": "Delegação",
+      "p": "Para quem domina: autonomia real e a confiança de quem lidera."
+    }
+  ],
+  "cta": "Fonte: apostila FGV – Gestão de Pessoas e Liderança"
+}

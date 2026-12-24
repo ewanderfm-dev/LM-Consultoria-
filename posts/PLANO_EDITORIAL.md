@@ -101,5 +101,6 @@ Para gerar a arte: `node posts/render.js posts/AAAA-MM-DD/post.json`
 | 39 | 2026-12-21 | Estratégia e gestão (FGV pi, miopia gerencial) | Quem olha longe decide melhor: ampliar o mapa, ouvir a ponta, pensar o amanhã | editorial/ivory |
 | 40 | 2026-12-22 | Pessoas (mentoria negociação por interesses + FGV pl U3) | Acordo bom serve aos dois lados: pessoas, interesses, opções | photo/burgundy |
 | 41 | 2026-12-23 | Pessoas (mentoria autocuidado + FGV pl U4) | Quem se cuida cuida melhor: corpo, mente, vínculos | quote/slate |
+| 42 | 2026-12-24 | Liderança (FGV pl p46–47, situacional) | Cada pessoa pede o líder do seu momento: direção, orientação e apoio, delegação | band/navy |
 
-Próximas sugestões do banco: liderança situacional E1–E4 (aprofundar), três atitudes empreendedoras. Evitar PRINCE2 gerenciar por exceção (já coberto na #08), liderança situacional E1–E4.
+Próximas sugestões do banco: três atitudes empreendedoras. Evitar PRINCE2 gerenciar por exceção (já coberto na #08), liderança situacional E1–E4.
