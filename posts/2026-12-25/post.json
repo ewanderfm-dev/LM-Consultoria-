@@ -1,0 +1,15 @@
+{
+  "layout": "cards",
+  "theme": "ivory",
+  "tag": "Pílula de Empreendedorismo",
+  "num": "#43",
+  "title": "Ideia<br>forte<br><em>se sustenta.</em>",
+  "titleSize": 112,
+  "lead": "Na mentoria, todo projeto passa pelo teste da autossustentabilidade: além de resolver uma dor real, ele precisa se pagar.",
+  "items": [
+    { "h": "Custo inicial", "p": "Quanto é preciso investir para começar." },
+    { "h": "Custo fixo", "p": "Quanto custa manter tudo de pé todo mês." },
+    { "h": "Rentabilidade", "p": "Quando e como a receita passa a cobrir os custos." }
+  ],
+  "cta": "Fonte: apostila FGV – Empreendedorismo"
+}

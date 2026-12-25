@@ -102,5 +102,6 @@ Para gerar a arte: `node posts/render.js posts/AAAA-MM-DD/post.json`
 | 40 | 2026-12-22 | Pessoas (mentoria negociação por interesses + FGV pl U3) | Acordo bom serve aos dois lados: pessoas, interesses, opções | photo/burgundy |
 | 41 | 2026-12-23 | Pessoas (mentoria autocuidado + FGV pl U4) | Quem se cuida cuida melhor: corpo, mente, vínculos | quote/slate |
 | 42 | 2026-12-24 | Liderança (FGV pl p46–47, situacional) | Cada pessoa pede o líder do seu momento: direção, orientação e apoio, delegação | band/navy |
+| 43 | 2026-12-25 | Empreendedorismo (mentoria autossustentabilidade + FGV emp) | Ideia forte se sustenta: custo inicial, custo fixo, rentabilidade | cards/ivory |
 
 Próximas sugestões do banco: três atitudes empreendedoras. Evitar PRINCE2 gerenciar por exceção (já coberto na #08), liderança situacional E1–E4.
