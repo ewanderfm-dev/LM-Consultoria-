@@ -1,0 +1,15 @@
+{
+  "layout": "classic",
+  "theme": "graphite",
+  "tag": "Pílula de Comunicação",
+  "num": "#44",
+  "title": "Ideia clara<br><em>abre portas.</em>",
+  "titleSize": 112,
+  "lead": "Um bom pitch cabe em poucos minutos e responde ao que quem escuta quer saber, na ordem certa.",
+  "items": [
+    { "h": "A dor", "p": "Qual problema real você resolve, e para quem." },
+    { "h": "A solução", "p": "Como você resolve, e por que isso funciona." },
+    { "h": "O pedido", "p": "O que você precisa de quem está ouvindo agora." }
+  ],
+  "cta": "Fonte: apostila FGV – Comunicação"
+}
