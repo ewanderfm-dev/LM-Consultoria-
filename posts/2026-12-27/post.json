@@ -1,0 +1,15 @@
+{
+  "layout": "editorial",
+  "theme": "cobalt",
+  "tag": "Pílula de Desempenho",
+  "num": "#45",
+  "title": "Esforço conta.<br><em>Valor transforma.</em>",
+  "titleSize": 108,
+  "lead": "Avaliar com foco no valor agregado é olhar menos para o volume de tarefas e mais para a diferença que elas fizeram.",
+  "items": [
+    { "h": "Do fazer ao mudar", "p": "Troque \"o que você fez?\" por \"o que mudou com isso?\"." },
+    { "h": "Valor para quem", "p": "Cliente, equipe e organização: quem ganhou com a entrega." },
+    { "h": "Reconhecer a contribuição", "p": "Valorize quem gera impacto, não só quem parece ocupado." }
+  ],
+  "cta": "Fonte: apostila FGV – Gestão de Pessoas e Liderança"
+}

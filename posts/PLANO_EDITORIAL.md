@@ -104,5 +104,6 @@ Para gerar a arte: `node posts/render.js posts/AAAA-MM-DD/post.json`
 | 42 | 2026-12-24 | Liderança (FGV pl p46–47, situacional) | Cada pessoa pede o líder do seu momento: direção, orientação e apoio, delegação | band/navy |
 | 43 | 2026-12-25 | Empreendedorismo (mentoria autossustentabilidade + FGV emp) | Ideia forte se sustenta: custo inicial, custo fixo, rentabilidade | cards/ivory |
 | 44 | 2026-12-26 | Facilitação e comunicação (mentoria pitch + FGV ec) | Ideia clara abre portas: dor, solução, pedido | classic/graphite |
+| 45 | 2026-12-27 | Liderança (FGV pl U7, valor agregado) | Esforço conta. Valor transforma: do fazer ao mudar, valor para quem, reconhecer | editorial/cobalt |
 
 Próximas sugestões do banco: três atitudes empreendedoras. Evitar PRINCE2 gerenciar por exceção (já coberto na #08), liderança situacional E1–E4.
