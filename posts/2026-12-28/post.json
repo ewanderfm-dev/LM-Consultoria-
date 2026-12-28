@@ -1,0 +1,24 @@
+{
+  "layout": "quote",
+  "theme": "navy",
+  "tag": "Pílula de Comunicação",
+  "num": "#46",
+  "title": "Presença comunica<br><em>antes da palavra.</em>",
+  "titleSize": 88,
+  "lead": "O não verbal confirma ou desmente o que dizemos. Quando ele se alinha à fala, a confiança aparece.",
+  "items": [
+    {
+      "h": "Olhar",
+      "p": "Mostra atenção e respeito por quem fala."
+    },
+    {
+      "h": "Postura",
+      "p": "Revela abertura ou resistência à conversa."
+    },
+    {
+      "h": "Tom de voz",
+      "p": "Muda o sentido da mesma frase: apoio ou cobrança."
+    }
+  ],
+  "cta": "Fonte: apostila FGV – Comunicação"
+}
