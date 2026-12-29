@@ -1,0 +1,25 @@
+{
+  "layout": "band",
+  "theme": "slate",
+  "keyword": "APRENDER",
+  "tag": "Pílula de Liderança",
+  "num": "#47",
+  "title": "Liderar<br>se aprende<br><em>todo dia.</em>",
+  "titleSize": 110,
+  "lead": "Liderança não é um dom de poucos. É um conjunto de competências que cresce com prática, feedback e humildade.",
+  "items": [
+    {
+      "h": "Dar direção",
+      "p": "Traduzir a estratégia em metas claras."
+    },
+    {
+      "h": "Desenvolver pessoas",
+      "p": "Ouvir, orientar e abrir espaço para crescer."
+    },
+    {
+      "h": "Ser exemplo",
+      "p": "Viver os valores que se pede à equipe."
+    }
+  ],
+  "cta": "Fonte: apostila FGV – Gestão de Pessoas e Liderança"
+}
