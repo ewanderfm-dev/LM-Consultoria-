@@ -1,0 +1,15 @@
+{
+  "layout": "photo",
+  "theme": "teal",
+  "tag": "Pílula de Carreira",
+  "num": "#48",
+  "title": "Revisar o ano<br><em>prepara o novo.</em>",
+  "titleSize": 100,
+  "lead": "No PDI, a análise da situação vem antes do próximo plano. Fim de ano é o momento ideal para fazer essa pausa.",
+  "items": [
+    { "h": "Celebrar", "p": "Reconheça o que deu certo e quem ajudou." },
+    { "h": "Aprender", "p": "Pergunte o que faria diferente, sem culpa." },
+    { "h": "Ajustar", "p": "Leve as lições para as metas de 2027." }
+  ],
+  "cta": "Fonte: apostila FGV – Gestão de Desempenho"
+}

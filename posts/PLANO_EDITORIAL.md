@@ -107,5 +107,6 @@ Para gerar a arte: `node posts/render.js posts/AAAA-MM-DD/post.json`
 | 45 | 2026-12-27 | Liderança (FGV pl U7, valor agregado) | Esforço conta. Valor transforma: do fazer ao mudar, valor para quem, reconhecer | editorial/cobalt |
 | 46 | 2026-12-28 | Facilitação e comunicação (FGV ec p12–16, não verbal) | Presença comunica antes da palavra: olhar, postura, tom de voz | quote/navy |
 | 47 | 2026-12-29 | Liderança (FGV pl U5, competências essenciais do líder) | Liderar se aprende todo dia: dar direção, desenvolver pessoas, ser exemplo | band/slate |
+| 48 | 2026-12-30 | Carreira (FGV gd p86–87, PDI: análise de situação) | Revisar o ano prepara o novo: celebrar, aprender, ajustar | photo/teal |
 
 Próximas sugestões do banco: três atitudes empreendedoras. Evitar PRINCE2 gerenciar por exceção (já coberto na #08), liderança situacional E1–E4.
