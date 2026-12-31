@@ -1,0 +1,15 @@
+{
+  "layout": "classic",
+  "theme": "cobalt",
+  "tag": "Pílula de Liderança",
+  "num": "#49",
+  "title": "Líder que pergunta<br><em>abre caminhos.</em>",
+  "titleSize": 100,
+  "lead": "Para começar 2027 ao lado da equipe, três perguntas valem mais do que qualquer discurso de abertura de ano.",
+  "items": [
+    { "h": "O que você quer alcançar?", "p": "Metas que nascem da conversa geram compromisso real." },
+    { "h": "O que pode atrapalhar?", "p": "Antecipar obstáculos é cuidar do caminho de cada um." },
+    { "h": "Como posso ajudar você?", "p": "A pergunta que transforma o chefe em líder que serve." }
+  ],
+  "cta": "Fonte: apostila FGV – Gestão de Desempenho"
+}
