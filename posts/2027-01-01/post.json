@@ -1,0 +1,24 @@
+{
+  "layout": "cards",
+  "theme": "plum",
+  "tag": "Pílula de Estratégia",
+  "num": "#50",
+  "title": "Meta alinhada<br>move<br><em>todos juntos.</em>",
+  "titleSize": 108,
+  "lead": "Com OKRs, os objetivos da empresa se desdobram em objetivos de equipe e de projeto. Cada pessoa vê onde o seu trabalho se encaixa.",
+  "items": [
+    {
+      "h": "Empresa",
+      "p": "Poucos objetivos claros que mostram a direção do ano."
+    },
+    {
+      "h": "Equipe",
+      "p": "Resultados-chave que traduzem a direção em entregas."
+    },
+    {
+      "h": "Projeto",
+      "p": "Metas do dia a dia conectadas ao que importa."
+    }
+  ],
+  "cta": "Fonte: apostila FGV – Gestão de Projetos"
+}

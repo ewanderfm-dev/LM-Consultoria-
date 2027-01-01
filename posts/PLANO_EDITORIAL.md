@@ -109,5 +109,6 @@ Para gerar a arte: `node posts/render.js posts/AAAA-MM-DD/post.json`
 | 47 | 2026-12-29 | Liderança (FGV pl U5, competências essenciais do líder) | Liderar se aprende todo dia: dar direção, desenvolver pessoas, ser exemplo | band/slate |
 | 48 | 2026-12-30 | Carreira (FGV gd p86–87, PDI: análise de situação) | Revisar o ano prepara o novo: celebrar, aprender, ajustar | photo/teal |
 | 49 | 2026-12-31 | Liderança (FGV gd p33, planejamento conjunto) | Líder que pergunta abre caminhos: o que alcançar, o que atrapalha, como ajudar | classic/cobalt |
+| 50 | 2027-01-01 | Estratégia e gestão (FGV pj p40, OKR desdobramento) | Meta alinhada move todos juntos: empresa, equipe, projeto | cards/plum |
 
 Próximas sugestões do banco: três atitudes empreendedoras. Evitar PRINCE2 gerenciar por exceção (já coberto na #08), liderança situacional E1–E4.
